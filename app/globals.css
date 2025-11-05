@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: 15 15 20;
+  --background: 250 250 255;
+}
+
+html, body, #__next { height: 100%; }
+
+body {
+  color: rgb(var(--foreground));
+  background: rgb(var(--background));
+}
+
+.container-prose p { @apply leading-7 text-gray-800; }
+.container-prose h2 { @apply text-xl font-semibold mt-6 mb-2; }
+.container-prose h3 { @apply text-lg font-semibold mt-5 mb-2; }
+.container-prose ul { @apply list-disc ml-6 space-y-1; }
+.container-prose ol { @apply list-decimal ml-6 space-y-1; }
+.container-prose a { @apply text-brand-700 underline; }
